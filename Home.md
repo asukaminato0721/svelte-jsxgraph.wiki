@@ -47,6 +47,16 @@ insert 插入代码区
 
 ---
 
+如果链接仅为 <https://wuyudi.github.io/svelte-jsxgraph/> 则一切照常
+
+如果链接形如 <https://wuyudi.github.io/svelte-jsxgraph/?link=xxxxxxxxx>, 则 App 会把 xxxxxxxxx 网站的 text 作为作图区代码导入。比如
+
+<https://wuyudi.github.io/svelte-jsxgraph/?link=https://raw.githubusercontent.com/wuyudi/fake-girlfriend/master/README.md>
+
+用途：去中心化，分享作品.
+
+---
+
 Q: 这个工具有啥用？
 
 A: 练习 Svelte 的，同时，曾经的我有大量在网页插几何图形的需求，用第三方（网络画板，GeoGebra）的问题是不可控，直接写这个 js 又缺乏补全。以及是满足一个自己造轮子的梦想。~~このジョルノ・ジョバァーナには夢がある~~
